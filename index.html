@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DURAPOWER 尽职调查报告</title>
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-slate-50 text-slate-700 font-sans">
+
+    <div class="flex">
+        <!-- Sticky Sidebar Navigation -->
+        <header class="sticky top-0 h-screen w-64 bg-white border-r border-slate-200 p-6 flex-shrink-0">
+            <div class="flex items-center mb-10">
+                <span class="bg-blue-600 text-white rounded-md p-2">
+                    <i data-lucide="file-check-2" class="w-8 h-8"></i>
+                </span>
+                <h1 class="text-xl font-bold ml-3 text-slate-800">尽职调查报告</h1>
+            </div>
+            <nav id="main-nav">
+                <ul class="space-y-2">
+                    <li><a href="#summary" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="file-text" class="w-4 h-4 mr-3"></i>报告摘要</a></li>
+                    <li><a href="#overview" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="building-2" class="w-4 h-4 mr-3"></i>公司概况</a></li>
+                    <li><a href="#financials" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="trending-up" class="w-4 h-4 mr-3"></i>财务状况</a></li>
+                    <li><a href="#market" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="gem" class="w-4 h-4 mr-3"></i>市场声誉</a></li>
+                    <li><a href="#swot" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="swords" class="w-4 h-4 mr-3"></i>SWOT分析</a></li>
+                    <li><a href="#risks" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="alert-triangle" class="w-4 h-4 mr-3"></i>风险揭示</a></li>
+                    <li><a href="#conclusion" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="check-check" class="w-4 h-4 mr-3"></i>结论与建议</a></li>
+                </ul>
+            </nav>
+            <div class="absolute bottom-6 left-6 text-xs text-slate-400">
+                <p>报告生成日期:</p>
+                <p>2025年9月19日</p>
+                <p class="mt-2">&copy; Neo Consulting</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-10">
+            <div class="max-w-4xl mx-auto">
+                <div class="mb-8">
+                    <h2 class="text-3xl font-bold text-slate-900">DURAPOWER Holdings</h2>
+                    <p class="text-lg text-slate-500">综合尽职调查报告</p>
+                </div>
+
+                <!-- 1. 报告摘要 -->
+                <section id="summary" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="file-text" class="icon"></i>报告摘要 (Executive Summary)</h3>
+                    <div class="card">
+                        <p class="mb-4">DURAPOWER在2023年实现了关键的财务拐点，收入翻倍并成功扭亏为盈，标志着其商业模式和市场扩张策略已见成效。公司凭借其端到端的垂直整合能力、超过10亿公里的完美安全记录及多项权威认证，在电动出行和储能领域建立了坚实的技术壁垒。来自控股股东Banpu NEXT的强大资金支持与战略协同，为其全球化扩张提供了有力保障。</p>
+                        <p>然而，公司也面临两大挑战：其一，“Durapower”品牌名在消费品市场的广泛使用稀释了其在工业领域的专业形象；其二，其在关键的中国市场的全资子公司存在法律纠纷记录，构成潜在的运营和声誉风险。综合来看，DURAPOWER是一个具备高增长潜力的投资标的，但需审慎管理其品牌战略并对中国区法律风险进行深入调查。</p>
+                    </div>
+                </section>
+
+                <!-- 2. 公司概况与核心业务 -->
+                <section id="overview" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="building-2" class="icon"></i>公司概况与核心业务</h3>
+                    <div class="card space-y-6">
+                        <div>
+                            <h4 class="font-semibold text-lg text-slate-800 mb-2">业务模式与市场定位</h4>
+                            <p>DURAPOWER成立于2009年，专注于高性能锂离子电池（LIB）的设计、制造和系统集成。作为汽车制造商的<strong>一级供应商(Tier-one supplier)</strong>，公司聚焦于四大高价值B2B市场：电动出行、固定式储能系统(ESS)、船舶应用和专业车辆，明确不涉足消费电子领域。</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-lg text-slate-800 mb-2">技术优势</h4>
+                            <ul class="list-disc list-inside space-y-2 text-slate-600">
+                                <li><strong>垂直整合能力：</strong> 具备从电芯到完整电池系统的端到端定制化能力。</li>
+                                <li><strong>卓越安全记录：</strong> 全球范围内超过10亿公里的安全行驶里程，拥有超过十年的完美安全记录。</li>
+                                <li><strong>高性能与耐用性：</strong> 产品具备高能量密度和超快充能力，并通过严苛环境测试。</li>
+                                <li><strong>权威认证：</strong> 获得 `IATF 16949`（汽车）和 `Bureau Veritas`（船级社）等顶级行业认证。</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-lg text-slate-800 mb-2">全球化战略</h4>
+                            <p>业务已覆盖全球25个国家和70个城市。公司正积极推进全球化布局，计划在中国苏州、泰国建立新工厂，并寻求在美国建立制造基地。</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. 财务健康状况分析 -->
+                <section id="financials" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="trending-up" class="icon"></i>财务健康状况分析</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="card">
+                            <h4 class="font-semibold text-lg text-slate-800 mb-2">盈利能力与增长趋势</h4>
+                            <p class="mb-4">公司在2023年实现了财务上的重大突破，年收入翻了一番以上，达到<strong>8730万新元</strong>，并从2022年的亏损状态转为盈利。这表明其商业模式进入高速增长和自我造血阶段。</p>
+                            <canvas id="revenueChart"></canvas>
+                        </div>
+                        <div class="card">
+                            <h4 class="font-semibold text-lg text-slate-800 mb-2">融资历史与股东支持</h4>
+                             <blockquote class="border-l-4 border-blue-500 pl-4 text-slate-600 italic">
+                                Banpu NEXT的增持不仅是财务投资，更是战略整合，为DURAPOWER提供了稳定的订单预期和强大的产业协同效应。
+                            </blockquote>
+                            <ul class="mt-4 space-y-2">
+                                <li><strong>战略投资:</strong> 2023年3月，泰国能源巨头 <span class="font-bold text-blue-600">Banpu NEXT</span> 注资7000万美元，持股比例增至65.10%，成为控股股东。</li>
+                                <li><strong>债务融资:</strong> 2021年10月，获得汇丰银行600万美元的传统债务融资。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. 市场与声誉评估 -->
+                <section id="market" class="report-section mb-12">
+                     <h3 class="section-title"><i data-lucide="gem" class="icon"></i>市场与声誉评估</h3>
+                     <div class="card">
+                         <h4 class="font-semibold text-lg text-slate-800 mb-2">品牌形象的二元性</h4>
+                         <p class="mb-4">DURAPOWER品牌形象存在显著的二元性，这对其专业形象的塑造构成了挑战。</p>
+                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                             <div class="bg-red-50 border border-red-200 rounded-lg p-4">
+                                 <h5 class="font-semibold text-red-800 flex items-center"><i data-lucide="thumbs-down" class="w-4 h-4 mr-2"></i>消费市场</h5>
+                                 <p class="text-sm text-red-700 mt-1">在社交平台和电商网站，“Durapower”品牌名与手电筒、剃须刀等消费品高度关联，造成品牌识别混淆。</p>
+                             </div>
+                             <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                                 <h5 class="font-semibold text-green-800 flex items-center"><i data-lucide="thumbs-up" class="w-4 h-4 mr-2"></i>B2B工业市场</h5>
+                                 <p class="text-sm text-green-700 mt-1">声誉主要通过与行业领导者的战略合作、标杆项目（如新加坡大士港AGV）及权威行业认证来建立和背书。</p>
+                             </div>
+                         </div>
+                     </div>
+                </section>
+
+                <!-- 5. 综合评估 (SWOT分析) -->
+                <section id="swot" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="swords" class="icon"></i>综合评估 (SWOT分析)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="card-swot bg-green-50">
+                            <h4 class="font-bold text-lg text-green-800 mb-3 flex items-center"><i data-lucide="shield-check" class="w-6 h-6 mr-2"></i>优势 (Strengths)</h4>
+                            <ul class="list-disc list-inside space-y-2 text-green-900">
+                                <li>强大的技术与安全记录</li>
+                                <li>强劲的财务支持与协同效应</li>
+                                <li>成功的市场验证与高增长</li>
+                                <li>完善的全球化战略与伙伴生态</li>
+                            </ul>
+                        </div>
+                        <div class="card-swot bg-red-50">
+                            <h4 class="font-bold text-lg text-red-800 mb-3 flex items-center"><i data-lucide="shield-alert" class="w-6 h-6 mr-2"></i>劣势 (Weaknesses)</h4>
+                            <ul class="list-disc list-inside space-y-2 text-red-900">
+                                <li>品牌形象在消费市场被稀释</li>
+                                <li>作为子公司治理独立性有限</li>
+                                <li>中国子公司存在局部法律风险</li>
+                                <li>历史财务数据显示盈利能力曾有波动</li>
+                            </ul>
+                        </div>
+                        <div class="card-swot bg-sky-50">
+                            <h4 class="font-bold text-lg text-sky-800 mb-3 flex items-center"><i data-lucide="lightbulb" class="w-6 h-6 mr-2"></i>机遇 (Opportunities)</h4>
+                            <ul class="list-disc list-inside space-y-2 text-sky-900">
+                                <li>全球能源转型带来的市场东风</li>
+                                <li>开拓美欧等新市场和新应用领域</li>
+                                <li>电池回收等循环经济价值链</li>
+                                <li>各国新能源政策的持续支持</li>
+                            </ul>
+                        </div>
+                        <div class="card-swot bg-amber-50">
+                             <h4 class="font-bold text-lg text-amber-800 mb-3 flex items-center"><i data-lucide="cloud-lightning" class="w-6 h-6 mr-2"></i>威胁 (Threats)</h4>
+                            <ul class="list-disc list-inside space-y-2 text-amber-900">
+                                <li>来自全球电池巨头的白热化竞争</li>
+                                <li>原材料价格波动与供应链风险</li>
+                                <li>下一代电池技术迭代的颠覆风险</li>
+                                <li>全球宏观经济不确定性</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. 风险揭示 -->
+                <section id="risks" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="alert-triangle" class="icon"></i>风险揭示</h3>
+                    <div class="card space-y-4">
+                        <div class="p-4 border border-yellow-300 bg-yellow-50 rounded-lg">
+                            <h5 class="font-semibold text-yellow-800 flex items-center"><i data-lucide="gavel" class="w-5 h-5 mr-2"></i>法律与合规风险</h5>
+                            <p class="text-yellow-700 mt-1">其100%控股的中国子公司“苏州新中能源科技有限公司”存在裁判文书、历史立案及开庭公告等法律风险记录。尽管集团层面声誉良好，但这可能对中国这一关键市场的运营和声誉带来潜在负面影响，需要进行更深入的专项调查。</p>
+                        </div>
+                        <div class="p-4 border border-orange-300 bg-orange-50 rounded-lg">
+                             <h5 class="font-semibold text-orange-800 flex items-center"><i data-lucide="users" class="w-5 h-5 mr-2"></i>市场竞争风险</h5>
+                            <p class="text-orange-700 mt-1">公司面临来自中国（如CATL, BYD）和韩国（LG, Samsung）等全球电池巨头的激烈竞争。这些巨头在规模、成本和研发投入上具有显著优势，可能在价格和技术上对DURAPOWER构成压力。</p>
+                        </div>
+                        <div class="p-4 border border-rose-300 bg-rose-50 rounded-lg">
+                            <h5 class="font-semibold text-rose-800 flex items-center"><i data-lucide="flask-conical" class="w-5 h-5 mr-2"></i>技术迭代风险</h5>
+                            <p class="text-rose-700 mt-1">固态电池等下一代技术的突破可能对现有的锂离子技术路线构成颠覆性挑战。公司需保持高强度的研发投入，以应对潜在的技术变革。</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- 7. 结论与建议 -->
+                <section id="conclusion" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="check-check" class="icon"></i>结论与建议</h3>
+                    <div class="card">
+                        <h4 class="font-semibold text-lg text-slate-800 mb-2">最终结论</h4>
+                        <p class="mb-6">DURAPOWER是一家在技术、市场和财务方面均展现出强大潜力的公司。其在2023年成功实现盈利，并拥有控股股东的强力支持，为未来增长奠定了坚实基础。核心技术和安全记录是其在B2B市场的王牌。然而，品牌认知混淆和中国子公司的法律风险是必须正视并加以管理的短板。总体而言，DURAPOWER是一个值得关注的高成长性标的。</p>
+                        
+                        <h4 class="font-semibold text-lg text-slate-800 mb-2">行动建议</h4>
+                        <ol class="list-decimal list-inside space-y-3">
+                            <li><strong>品牌战略重塑：</strong>建议启动专项品牌项目，为工业级B2B业务建立独特且清晰的品牌标识，以区别于消费品市场，强化其专业形象。</li>
+                            <li><strong>深化法律尽调：</strong>针对苏州子公司的法律问题，委派中国本地法律顾问进行深入调查，评估风险的性质、规模和潜在影响，并制定应对预案。</li>
+                            <li><strong>监控竞争格局：</strong>建立市场情报机制，密切跟踪主要竞争对手的技术路线、产能扩张和定价策略，保持战略灵活性。</li>
+                            <li><strong>强化协同效应：</strong>建议管理层定期向董事会汇报与母公司Banpu NEXT的战略协同进展，确保协同价值最大化，并将其作为向市场传递信心的关键信息。</li>
+                        </ol>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
